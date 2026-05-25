@@ -1,0 +1,77 @@
+{
+  "description": "示例患者数据 - 用于端到端测试和演示（脱敏数据）",
+  "patients": [
+    {
+      "patient_id": "P001",
+      "name": "患者甲",
+      "region": "本市",
+      "cross_hospital_records": [
+        {
+          "drug_code": "C10AA01",
+          "drug_name": "阿托伐他汀钙片",
+          "trade_name": "立普妥",
+          "dosage": "20mg×1次/日",
+          "hospital": "市第一医院",
+          "prescribe_date": "2026-05-20",
+          "department": "心内科"
+        },
+        {
+          "drug_code": "C10AA01",
+          "drug_name": "阿托伐他汀钙片",
+          "trade_name": "立普妥",
+          "dosage": "20mg×1次/日",
+          "hospital": "市第二医院",
+          "prescribe_date": "2026-05-18",
+          "department": "内分泌科"
+        }
+      ]
+    },
+    {
+      "patient_id": "P002",
+      "name": "患者乙",
+      "region": "本省",
+      "cross_hospital_records": [
+        {
+          "drug_code": "A10AB05",
+          "drug_name": "门冬胰岛素30注射液",
+          "trade_name": "诺和锐30",
+          "dosage": "30iu×2次/日",
+          "hospital": "省人民医院",
+          "prescribe_date": "2026-05-15",
+          "department": "内分泌科"
+        }
+      ]
+    },
+    {
+      "patient_id": "P003",
+      "name": "患者丙",
+      "region": "本市",
+      "cross_hospital_records": []
+    },
+    {
+      "patient_id": "P004",
+      "name": "患者丁",
+      "region": "邻市",
+      "cross_hospital_records": [
+        {
+          "drug_code": "M01AE01",
+          "drug_name": "布洛芬缓释胶囊",
+          "trade_name": "芬必得",
+          "dosage": "300mg×2次/日",
+          "hospital": "邻市人民医院",
+          "prescribe_date": "2026-05-22",
+          "department": "骨科"
+        },
+        {
+          "drug_code": "N02BE01",
+          "drug_name": "对乙酰氨基酚片",
+          "trade_name": "泰诺林",
+          "dosage": "500mg×3次/日",
+          "hospital": "邻市人民医院",
+          "prescribe_date": "2026-05-21",
+          "department": "骨科"
+        }
+      ]
+    }
+  ]
+}

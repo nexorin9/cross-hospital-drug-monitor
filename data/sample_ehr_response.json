@@ -1,0 +1,93 @@
+{
+  "description": "区域EHR平台模拟响应示例 - 用于API集成测试",
+  "responses": [
+    {
+      "request": {
+        "patient_id": "P001",
+        "time_window_days": 30
+      },
+      "response": {
+        "patient_id": "P001",
+        "query_time": "2026-05-25T10:30:00Z",
+        "region": "本市区域EHR共享平台",
+        "total_records": 2,
+        "records": [
+          {
+            "drug_code": "C10AA01",
+            "drug_name": "阿托伐他汀钙片",
+            "trade_name": "立普妥",
+            "dosage": "20mg×1次/日",
+            "hospital": "市第一医院",
+            "hospital_code": "H001",
+            "prescribe_date": "2026-05-20",
+            "prescriber": "Dr.张",
+            "department": "心内科"
+          },
+          {
+            "drug_code": "C10AA01",
+            "drug_name": "阿托伐他汀钙片",
+            "trade_name": "立普妥",
+            "dosage": "20mg×1次/日",
+            "hospital": "市第二医院",
+            "hospital_code": "H002",
+            "prescribe_date": "2026-05-18",
+            "prescriber": "Dr.李",
+            "department": "内分泌科"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "patient_id": "P002",
+        "time_window_days": 30
+      },
+      "response": {
+        "patient_id": "P002",
+        "query_time": "2026-05-25T10:30:00Z",
+        "region": "本省EHR共享平台",
+        "total_records": 1,
+        "records": [
+          {
+            "drug_code": "A10AB05",
+            "drug_name": "门冬胰岛素30注射液",
+            "trade_name": "诺和锐30",
+            "dosage": "30iu×2次/日",
+            "hospital": "省人民医院",
+            "hospital_code": "H003",
+            "prescribe_date": "2026-05-15",
+            "prescriber": "Dr.王",
+            "department": "内分泌科"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "patient_id": "P003",
+        "time_window_days": 30
+      },
+      "response": {
+        "patient_id": "P003",
+        "query_time": "2026-05-25T10:30:00Z",
+        "region": "本市区域EHR共享平台",
+        "total_records": 0,
+        "records": []
+      }
+    }
+  ],
+  "error_responses": {
+    "timeout": {
+      "code": "EHR_TIMEOUT",
+      "message": "区域EHR平台查询超时，请稍后重试或手动确认患者用药史"
+    },
+    "auth_failed": {
+      "code": "EHR_AUTH_FAILED",
+      "message": "EHR平台认证失败，请检查API配置"
+    },
+    "patient_not_found": {
+      "code": "EHR_PATIENT_NOT_FOUND",
+      "message": "未找到该患者的EHR记录，可能尚未接入区域平台"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "description": "药品成分映射表示例 - 用于药品标准化测试（20+条常见映射）",
+  "mappings": [
+    {
+      "trade_name": "立普妥",
+      "generic_name": "阿托伐他汀钙片",
+      "atc_code": "C10AA01",
+      "manufacturer": "辉瑞"
+    },
+    {
+      "trade_name": "美降之",
+      "generic_name": "洛伐他汀片",
+      "atc_code": "C10AA02",
+      "manufacturer": "默沙东"
+    },
+    {
+      "trade_name": "可特",
+      "generic_name": "洛伐他汀片",
+      "atc_code": "C10AA02",
+      "manufacturer": "其他"
+    },
+    {
+      "trade_name": "诺和锐30",
+      "generic_name": "门冬胰岛素30注射液",
+      "atc_code": "A10AB05",
+      "manufacturer": "诺和诺德"
+    },
+    {
+      "trade_name": "诺和灵",
+      "generic_name": "精蛋白重组人胰岛素注射液",
+      "atc_code": "A10AC01",
+      "manufacturer": "诺和诺德"
+    },
+    {
+      "trade_name": "芬必得",
+      "generic_name": "布洛芬缓释胶囊",
+      "atc_code": "M01AE01",
+      "manufacturer": "中美史克"
+    },
+    {
+      "trade_name": "泰诺林",
+      "generic_name": "对乙酰氨基酚片",
+      "atc_code": "N02BE01",
+      "manufacturer": "强生"
+    },
+    {
+      "trade_name": "泰诺",
+      "generic_name": "对乙酰氨基酚片",
+      "atc_code": "N02BE01",
+      "manufacturer": "强生"
+    },
+    {
+      "trade_name": "阿司匹林",
+      "generic_name": "乙酰水杨酸片",
+      "atc_code": "N02BA01",
+      "manufacturer": "拜耳"
+    },
+    {
+      "trade_name": "拜阿司匹灵",
+      "generic_name": "乙酰水杨酸片",
+      "atc_code": "N02BA01",
+      "manufacturer": "拜耳"
+    },
+    {
+      "trade_name": "代文",
+      "generic_name": "缬沙坦胶囊",
+      "atc_code": "C09CA03",
+      "manufacturer": "诺华"
+    },
+    {
+      "trade_name": "科素亚",
+      "generic_name": "氯沙坦钾片",
+      "atc_code": "C09CA01",
+      "manufacturer": "默沙东"
+    },
+    {
+      "trade_name": "倍他乐克",
+      "generic_name": "酒石酸美托洛尔片",
+      "atc_code": "C07AB02",
+      "manufacturer": "阿斯利康"
+    },
+    {
+      "trade_name": "络活喜",
+      "generic_name": "苯磺酸氨氯地平片",
+      "atc_code": "C08CA01",
+      "manufacturer": "辉瑞"
+    },
+    {
+      "trade_name": "压氏达",
+      "generic_name": "苯磺酸氨氯地平片",
+      "atc_code": "C08CA01",
+      "manufacturer": "辉瑞"
+    },
+    {
+      "trade_name": "二甲双胍",
+      "generic_name": "盐酸二甲双胍片",
+      "atc_code": "A10BA02",
+      "manufacturer": "施贵宝"
+    },
+    {
+      "trade_name": "格华止",
+      "generic_name": "盐酸二甲双胍片",
+      "atc_code": "A10BA02",
+      "manufacturer": "施贵宝"
+    },
+    {
+      "trade_name": "拜唐苹",
+      "generic_name": "阿卡波糖片",
+      "atc_code": "A10BF01",
+      "manufacturer": "拜耳"
+    },
+    {
+      "trade_name": "卡博平",
+      "generic_name": "阿卡波糖片",
+      "atc_code": "A10BF01",
+      "manufacturer": "拜耳"
+    },
+    {
+      "trade_name": "达美康",
+      "generic_name": "格列齐特缓释片",
+      "atc_code": "A10BB04",
+      "manufacturer": "施维雅"
+    },
+    {
+      "trade_name": "亚莫利",
+      "generic_name": "格列美脲片",
+      "atc_code": "A10BB12",
+      "manufacturer": "赛诺菲"
+    },
+    {
+      "trade_name": "蒙诺",
+      "generic_name": "福辛普利钠片",
+      "atc_code": "C09AA02",
+      "manufacturer": "施贵宝"
+    },
+    {
+      "trade_name": "洛汀新",
+      "generic_name": "贝那普利片",
+      "atc_code": "C09AA03",
+      "manufacturer": "诺华"
+    },
+    {
+      "trade_name": "波依定",
+      "generic_name": "非洛地平缓释片",
+      "atc_code": "C08CA02",
+      "manufacturer": "阿斯利康"
+    }
+  ]
+}
